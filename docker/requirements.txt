@@ -1,5 +1,5 @@
 # Feste Versionen – Updates bewusst einspielen (pip list --outdated)
-fastapi==0.165.0
+fastapi==0.165.1
 uvicorn==0.54.0
 httpx==0.28.1
 python-multipart==0.0.34
